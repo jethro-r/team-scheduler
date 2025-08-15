@@ -1,0 +1,101 @@
+{
+  "people": [
+    {
+      "id": "p1",
+      "name": "Alice Johnson",
+      "email": "alice.johnson@example.com",
+      "role": "Senior Developer",
+      "department": "Engineering",
+      "phone": "+64 21 123 4567",
+      "availability": {
+        "monday": ["09:00-17:00"],
+        "tuesday": ["09:00-17:00"],
+        "wednesday": ["09:00-17:00"],
+        "thursday": ["09:00-17:00"],
+        "friday": ["09:00-15:00"]
+      },
+      "notes": "Prefers morning meetings. Works best with flexible deadlines.",
+      "status": "Active"
+    },
+    {
+      "id": "p2",
+      "name": "Bob Smith",
+      "email": "bob.smith@example.com",
+      "role": "UX Designer",
+      "department": "Design",
+      "phone": "+64 21 765 4321",
+      "availability": {
+        "monday": ["10:00-18:00"],
+        "tuesday": ["10:00-18:00"],
+        "wednesday": ["10:00-18:00"],
+        "thursday": ["10:00-18:00"],
+        "friday": []
+      },
+      "notes": "Works remotely. Avoid scheduling Friday meetings.",
+      "status": "Active"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "name": "Coding",
+      "description": "Focused time for writing and testing software features.",
+      "type": "Work",
+      "location": "Office – Dev Room",
+      "start": "07:00",
+      "end": "09:00",
+      "requirements": ["Laptop", "IDE", "Access to Git repository"],
+      "priority": 3,
+      "repeatable": [1, 2, 3, 4, 5],
+      "tags": ["development", "programming", "feature"],
+      "colour": "#2563eb",
+      "notes": "Best scheduled in the morning for deep work.",
+      "peopleIds": ["p1"]
+    },
+    {
+      "id": "a2",
+      "name": "Meeting",
+      "description": "Team meetings to discuss project progress and blockers.",
+      "type": "Meeting",
+      "location": "Conference Room B",
+      "start": "09:30",
+      "end": "10:30",
+      "requirements": ["Meeting room", "Video conference setup"],
+      "priority": 2,
+      "repeatable": [1, 3, 5],
+      "tags": ["collaboration", "planning"],
+      "colour": "#16a34a",
+      "notes": "Prefer mornings for best attendance.",
+      "peopleIds": ["p1", "p2"]
+    }
+  ],
+  "schedules": [
+    {
+      "id": "s1",
+      "personId": "p1",
+      "activityId": "a1",
+      "day": 1,
+      "start": "07:00",
+      "end": "09:00",
+      "priority": 3
+    },
+    {
+      "id": "s2",
+      "personId": "p1",
+      "activityId": "a2",
+      "day": 1,
+      "start": "09:30",
+      "end": "10:30",
+      "priority": 2
+    },
+    {
+      "id": "s3",
+      "personId": "p2",
+      "activityId": "a2",
+      "day": 1,
+      "start": "09:30",
+      "end": "10:30",
+      "priority": 2
+    }
+  ]
+}
